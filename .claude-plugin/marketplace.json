@@ -1,0 +1,17 @@
+{
+  "name": "claude-cloud-environment-setup",
+  "owner": { "name": "Bunty Somroy / Red Pine Digital" },
+  "metadata": {
+    "description": "Interactive skills for configuring and maintaining Claude Code cloud (claude.ai/code) environment setup scripts",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-cloud-environment-setup",
+      "description": "Two skills that generate, apply, and maintain Claude Code cloud environment setup scripts: /cloud-setup-guide for first-time setup, /update-cloud-setup for maintaining an existing one",
+      "author": { "name": "Bunty Somroy / Red Pine Digital" },
+      "homepage": "https://github.com/buntysomroy/claude-cloud-environment-setup",
+      "source": "./"
+    }
+  ]
+}

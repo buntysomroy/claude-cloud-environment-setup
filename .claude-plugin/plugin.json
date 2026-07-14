@@ -1,0 +1,8 @@
+{
+  "name": "claude-cloud-environment-setup",
+  "version": "0.1.0",
+  "description": "Interactive skills for configuring and maintaining Claude Code cloud (claude.ai/code) environment setup scripts",
+  "author": { "name": "Bunty Somroy / Red Pine Digital" },
+  "repository": "https://github.com/buntysomroy/claude-cloud-environment-setup",
+  "license": "MIT"
+}
